@@ -1,0 +1,41 @@
+name: Tetris
+---
+project_type: app
+---
+maturity: concept
+---
+languages: py
+---
+platforms: macOS, Linux, Windows, iOS, Android
+---
+short_description: A falling-block puzzle game demonstrating BeeWare's app tooling.
+---
+description:
+
+Tetris is a sample application that shows how BeeWare's tooling can be used to
+build a complete end-user experience. The game is implemented with the
+`Toga <https://beeware.org/project/projects/libraries/toga/>`__ widget toolkit
+and packaged for desktop and mobile platforms with `Briefcase
+<https://beeware.org/project/projects/tools/briefcase/>`__.
+
+Players drop, rotate, and stack geometric tiles to clear complete rows. The
+project demonstrates:
+
+* Declarative user interfaces built with Toga widgets.
+* Cross-platform input handling for keyboard and touch controls.
+* A lightweight game loop implemented with timers and canvas drawing.
+* Distribution-ready builds produced with Briefcase application templates.
+
+This example is also a companion to the "Building a Toga app" tutorial series.
+It walks through organising game state, managing assets, and packaging the
+result as an installable application for each supported platform.
+---
+help_required:
+
+Tetris is open to contributions that improve gameplay polish, localisation, and
+accessibility. Additional tutorials that highlight specific sections of the
+codebase are also welcome.
+---
+pun:
+
+We think it is a *block*-buster way to explore the BeeWare toolchain.
